@@ -2,7 +2,7 @@
 FROM node:22-alpine
 RUN apk add --no-cache ffmpeg
 WORKDIR /app
-COPY onda-src-v11.tar.gz /tmp/onda.tgz
+COPY onda-src-v12.tar.gz /tmp/onda.tgz
 RUN tar xzf /tmp/onda.tgz --strip-components=1 -C /app && rm /tmp/onda.tgz
 ENV PORT=3000
 EXPOSE 3000
